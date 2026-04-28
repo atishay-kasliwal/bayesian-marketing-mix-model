@@ -3,10 +3,10 @@ Export all MMM results to a single consolidated CSV for Tableau Public.
 Run after executing notebooks 02 and 04.
 """
 import sys
-sys.path.append('..')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
 import pandas as pd
 import numpy as np
-from pathlib import Path
 
 from src.mmm_utils import (
     CHANNEL_COLS, apply_transformations,
