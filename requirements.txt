@@ -1,0 +1,11 @@
+pymc-marketing
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+prophet
+jupyter
+plotly
+langchain
+scikit-learn
